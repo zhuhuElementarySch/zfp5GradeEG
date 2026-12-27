@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>國小四五年級英語互動對話練習</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>國小四、五年級英語互動對話練習</h1>
+    <p class="subtitle">先點擊喇叭聽發音，再切換「角色扮演」練習對話，準備好就能找老師考核喔！</p>
+  </header>
+
+  <main class="container">
+    <!-- 年級與單元選擇 -->
+    <section class="selector-panel" aria-label="單元選擇">
+      <div class="grade-tabs" role="tablist">
+        <button class="grade-btn active" data-grade="g4" type="button">四年級</button>
+        <button class="grade-btn" data-grade="g5" type="button">五年級</button>
+      </div>
+      <div class="unit-tabs" id="unitTabs">
+        <!-- 由 script.js 動態產生 -->
+      </div>
+    </section>
+
+    <!-- 語音與模式控制列 -->
+    <section class="control-bar" aria-label="語音與練習設定">
+      <div class="control-group">
+        <span class="control-label">練習模式：</span>
+        <button class="mode-btn active" data-mode="listen" type="button">自由聽讀</button>
+        <button class="mode-btn" data-mode="roleplay" type="button">角色互動對話</button>
+      </div>
+
+      <div class="control-group">
+        <label class="control-label" for="rateRange">語速：<span id="rateValue">0.9</span>x</label>
+        <input type="range" id="rateRange" min="0.6" max="1.2" step="0.1" value="0.9" />
+      </div>
+
+      <div class="control-group">
+        <button id="toggleZhBtn" class="ghost-btn" type="button">隱藏中文</button>
+        <button id="playAllBtn" class="primary-btn" type="button">▶ 播放整段對話</button>
+      </div>
+    </section>
+
+    <!-- 單字快覽區（可點擊發音） -->
+    <section class="vocab-section" aria-label="單元單字">
+      <h2>本課單字與發音（點擊聽讀）</h2>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+    <!-- 對話練習區 -->
+    <section class="dialogue-section" aria-label="互動對話">
+      <div class="dialogue-header">
+        <h2 id="dialogueTitle">Unit 3: Be Honest</h2>
+        <div class="role-hint" id="roleHint" hidden>
+          <span>請輪流唸出 <strong>B</strong> 的台詞，再按「輪到我唸完了，聽下一句」</span>
+        </div>
+      </div>
+
+      <div class="chat-box" id="chatBox">
+        <!-- 由 script.js 動態產生對話泡泡 -->
+      </div>
+
+      <div class="roleplay-actions" id="roleplayActions" hidden>
+        <button id="nextStepBtn" class="primary-btn" type="button">下一句對話 ➜</button>
+        <button id="restartRoleplayBtn" class="ghost-btn" type="button">重新開始對話</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>提示：使用 Chrome 或 Edge 瀏覽器可獲得最清晰的英語發音效果。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
