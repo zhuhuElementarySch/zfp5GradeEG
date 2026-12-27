@@ -25,7 +25,7 @@ const LESSON_DATA = {
           { speaker: "A", en: "It's not my pencil. Is this your eraser?", zh: "這不是我的鉛筆。這是你的橡皮擦嗎？" },
           { speaker: "B", en: "No. It's your eraser.", zh: "不是。那是你的橡皮擦。" },
           { speaker: "A", en: "Is this your ax?", zh: "這是你的斧頭嗎？" },
-          { speaker: "B", en: "No, it's not. Let's take them to the lost and found.", zh: "不，不是。我們把它們拿到失物招領處吧。" }
+          { speaker: "B", en: "No, it's not. Let's take it to the lost and found.", zh: "不，不是。我們把它拿到失物招領處吧。" }
         ]
       },
       {
@@ -110,8 +110,8 @@ const LESSON_DATA = {
           { speaker: "A", en: "What's your favorite subject?", zh: "你最喜歡的科目是什麼？" },
           { speaker: "B", en: "My favorite subject is English.", zh: "我最喜歡的科目是英語。" },
           { speaker: "A", en: "I love math.", zh: "我喜歡數學。" },
-          { speaker: "B", en: "You have PE class on Tuesday.", zh: "你星期二有體育課。" },
-          { speaker: "A", en: "I also have cooking class on Tuesday. That's my favorite class too.", zh: "我星期二也有烹飪課。那也是我最喜歡的課。" }
+          { speaker: "B", en: "I have PE class on Tuesday, I love it.", zh: "我星期二有我最愛的體育課。" },
+          { speaker: "A", en: "Me also. That's my favorite class too.", zh: "我星期二也有。那也是我最喜歡的課。" }
         ]
       }
     ]
